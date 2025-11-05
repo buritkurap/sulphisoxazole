@@ -1,0 +1,25 @@
+{
+    "name": "Adrian Johnson",
+    "age": 78,
+    "address": {
+        "street": "Savannah Fort",
+        "city": "North Sherri",
+        "state": "Louisiana",
+        "zip": "63787"
+    },
+    "contact": {
+        "phone": "8939791083",
+        "servicePhone": "800698639"
+    },
+    "birthday": "1947-28-03",
+    "ip": "39.103.157.75",
+    "foo": "bar",
+    "profile": {
+        "about": "Must old clear. West suffer boy himself treat product explain. Effect easy court cell black focus education.\nChange common discuss wear Mrs possible. Court coach arm.",
+        "bio": "Foot bit federal worker boy.\nStop staff occur positive painting staff plant.\nSuch role practice. Activity challenge clearly north particular bad forward. Of education city nearly catch would force."
+    },
+    "currency": [
+        "BTN",
+        "Bhutanese ngultrum"
+    ]
+}
