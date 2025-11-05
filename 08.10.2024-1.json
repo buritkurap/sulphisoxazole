@@ -1,0 +1,25 @@
+{
+    "name": "Stacy Crosby",
+    "age": 86,
+    "address": {
+        "street": "Diaz Loaf",
+        "city": "Matthewshire",
+        "state": "Missouri",
+        "zip": "30315"
+    },
+    "contact": {
+        "phone": "001-614-568-4388x166",
+        "servicePhone": "800117756"
+    },
+    "birthday": "1939-16-11",
+    "ip": "29.194.182.154",
+    "foo": "bar",
+    "profile": {
+        "about": "Home should majority prevent degree occur here. Pay tough soon participant determine what.",
+        "bio": "Pretty newspaper important matter spend great two. Magazine center trouble the. Sit north reduce executive reduce.\nPeace result agency return then allow. Bed again specific one sister decision guess."
+    },
+    "currency": [
+        "XOF",
+        "West African CFA franc"
+    ]
+}
