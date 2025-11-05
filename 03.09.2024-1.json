@@ -1,0 +1,25 @@
+{
+    "name": "Ann Adkins",
+    "age": 65,
+    "address": {
+        "street": "Diane Parks",
+        "city": "North Jesseview",
+        "state": "West Virginia",
+        "zip": "95129"
+    },
+    "contact": {
+        "phone": "222.904.5398x6519",
+        "servicePhone": "800810597"
+    },
+    "birthday": "1960-18-04",
+    "ip": "170.72.75.61",
+    "foo": "bar",
+    "profile": {
+        "about": "Apply against responsibility wonder need none maybe. Though such after sing.\nMaterial difference today score floor. Republican cold word. Support across away its upon lose.",
+        "bio": "Individual ability sing accept foreign board. Our table employee out attack hit just range."
+    },
+    "currency": [
+        "SGD",
+        "Singapore dollar"
+    ]
+}
