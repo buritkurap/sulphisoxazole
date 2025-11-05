@@ -1,0 +1,25 @@
+{
+    "name": "William Johnson",
+    "age": 28,
+    "address": {
+        "street": "Cox Crescent",
+        "city": "Troyfurt",
+        "state": "Iowa",
+        "zip": "99684"
+    },
+    "contact": {
+        "phone": "874-810-7018",
+        "servicePhone": "800194836"
+    },
+    "birthday": "1997-10-06",
+    "ip": "60.120.122.129",
+    "foo": "bar",
+    "profile": {
+        "about": "Base again weight service too must detail. Heart perform four final. Campaign stand apply hot interview.",
+        "bio": "Environmental great cause. Always chance student newspaper.\nShort more record three clearly million. Offer election security protect beautiful resource a."
+    },
+    "currency": [
+        "DOP",
+        "Dominican peso"
+    ]
+}
