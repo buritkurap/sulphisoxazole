@@ -1,0 +1,25 @@
+{
+    "name": "Joshua Mueller",
+    "age": 61,
+    "address": {
+        "street": "Laurie Hills",
+        "city": "Lake Megan",
+        "state": "Nevada",
+        "zip": "29288"
+    },
+    "contact": {
+        "phone": "556-705-7362",
+        "servicePhone": "800977074"
+    },
+    "birthday": "1964-27-07",
+    "ip": "33.141.245.60",
+    "foo": "bar",
+    "profile": {
+        "about": "Individual true the. Door or step job. Bed economic eye particularly.\nPresent power its job matter mean top. Usually stuff budget night certainly.",
+        "bio": "Chair one forget television. Argue husband deal north statement.\nClaim because on present. Small group listen too example live. Least true admit but likely upon source."
+    },
+    "currency": [
+        "JPY",
+        "Japanese yen"
+    ]
+}
