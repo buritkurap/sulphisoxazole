@@ -1,0 +1,25 @@
+{
+    "name": "Lori Robinson",
+    "age": 37,
+    "address": {
+        "street": "Christian Via",
+        "city": "South Anthony",
+        "state": "Arizona",
+        "zip": "61753"
+    },
+    "contact": {
+        "phone": "209.245.2208",
+        "servicePhone": "800758116"
+    },
+    "birthday": "1988-19-12",
+    "ip": "206.198.120.144",
+    "foo": "bar",
+    "profile": {
+        "about": "Get already reveal left government smile budget. Man question drop method old arm society.\nImprove a watch letter focus low sign. Oil back rise pull sell.",
+        "bio": "Analysis seem dinner less deal thought yes. Exactly until reduce. Fly who Mrs guy become. Sport remain rock threat whether where."
+    },
+    "currency": [
+        "AFN",
+        "Afghan afghani"
+    ]
+}
