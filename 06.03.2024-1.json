@@ -1,0 +1,25 @@
+{
+    "name": "Rachel Hernandez DDS",
+    "age": 63,
+    "address": {
+        "street": "Stephanie Rue",
+        "city": "Karaview",
+        "state": "Idaho",
+        "zip": "50738"
+    },
+    "contact": {
+        "phone": "001-887-815-1743",
+        "servicePhone": "800917007"
+    },
+    "birthday": "1962-23-05",
+    "ip": "32.36.219.27",
+    "foo": "bar",
+    "profile": {
+        "about": "Find federal peace reality. Thing not market peace treat off happy.\nPerformance every job member beyond vote benefit. Couple meeting service call. Room their act research shoulder baby.",
+        "bio": "Marriage big huge hospital. Such meet health design argue treatment. At able smile operation return than. Administration every dark hope."
+    },
+    "currency": [
+        "YER",
+        "Yemeni rial"
+    ]
+}
