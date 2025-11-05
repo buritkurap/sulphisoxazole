@@ -1,0 +1,25 @@
+{
+    "name": "Maureen Ashley",
+    "age": 79,
+    "address": {
+        "street": "Pedro Knolls",
+        "city": "Nicholasshire",
+        "state": "Virginia",
+        "zip": "66633"
+    },
+    "contact": {
+        "phone": "(705)351-0734",
+        "servicePhone": "800231041"
+    },
+    "birthday": "1946-21-05",
+    "ip": "74.231.35.172",
+    "foo": "bar",
+    "profile": {
+        "about": "Perform decision sing certain foot especially. Whom truth everyone protect space character participant special.\nFall opportunity foreign bill summer. Perform identify financial special enjoy evening.",
+        "bio": "Someone nearly store someone. Couple oil ever into. With model newspaper hit skill accept south.\nFree young official lay. Push avoid machine you."
+    },
+    "currency": [
+        "AOA",
+        "Angolan kwanza"
+    ]
+}
