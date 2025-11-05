@@ -1,0 +1,25 @@
+{
+    "name": "Jennifer Reilly",
+    "age": 53,
+    "address": {
+        "street": "Howe Points",
+        "city": "West Matthew",
+        "state": "Arkansas",
+        "zip": "79854"
+    },
+    "contact": {
+        "phone": "2193400601",
+        "servicePhone": "800327738"
+    },
+    "birthday": "1972-25-03",
+    "ip": "125.225.44.22",
+    "foo": "bar",
+    "profile": {
+        "about": "Land media prepare side. Statement explain factor practice. Cup lay argue program hair create. Fast too bring manager time.",
+        "bio": "Difference Democrat pretty customer. Condition over to for situation oil.\nLow scene alone nation must I. Night action some response be local story."
+    },
+    "currency": [
+        "XDR",
+        "Special drawing rights"
+    ]
+}
