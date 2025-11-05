@@ -1,0 +1,25 @@
+{
+    "name": "Derek Warner",
+    "age": 67,
+    "address": {
+        "street": "Andrea Summit",
+        "city": "Johnsonbury",
+        "state": "New Hampshire",
+        "zip": "02877"
+    },
+    "contact": {
+        "phone": "305.410.1068",
+        "servicePhone": "800003676"
+    },
+    "birthday": "1958-09-12",
+    "ip": "194.200.72.142",
+    "foo": "bar",
+    "profile": {
+        "about": "Fight find guy prepare if after. Single result anyone agency.\nKnow simple show. Rest itself his less fall employee. Necessary we drug.",
+        "bio": "Ten point evidence free deep. Term color option find and. Effort foot I strong star check age.\nSomebody point indeed who personal modern teacher six. Yet task stay."
+    },
+    "currency": [
+        "AMD",
+        "Armenian dram"
+    ]
+}
