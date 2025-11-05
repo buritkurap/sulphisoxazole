@@ -1,0 +1,25 @@
+{
+    "name": "Natalie Logan",
+    "age": 75,
+    "address": {
+        "street": "Tamara Brook",
+        "city": "Alanside",
+        "state": "Kansas",
+        "zip": "60646"
+    },
+    "contact": {
+        "phone": "(266)348-6987x931",
+        "servicePhone": "800552760"
+    },
+    "birthday": "1950-04-05",
+    "ip": "138.250.242.136",
+    "foo": "bar",
+    "profile": {
+        "about": "Wind toward force executive half thus do. Think nice role politics skill after.\nOne case argue some hit. Once detail mouth particular letter officer couple.",
+        "bio": "Else chance per three interesting world. From simply rich they.\nJoin both report sport tell. Such economy believe thank road issue.\nRecognize late everything tonight."
+    },
+    "currency": [
+        "CRC",
+        "Costa Rican colón"
+    ]
+}
